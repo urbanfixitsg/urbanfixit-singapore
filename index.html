@@ -1,131 +1,1029 @@
+
+
 <!DOCTYPE html>
+
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Handyman Singapore | Electrician & Home Repair - Urban Fixit</title>
-  <meta name="description" content="Urban Fixit Singapore provides reliable electrical repair, light and fan installation, power point repair, and handyman services for homes, offices and businesses across Singapore.">
-  <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://urbanfixitsg.github.io/urbanfixit-singapore/">
-  <meta name="theme-color" content="#101827">
-  <meta property="og:title" content="Urban Fixit Singapore | Electrical & Handyman Services">
-  <meta property="og:description" content="Reliable electrical and handyman services. Serving homes, offices and businesses across Singapore.">
-  <meta property="og:type" content="website">
-  <style>
-    :root{--navy:#101827;--navy2:#17243a;--yellow:#ffbd36;--white:#fff;--muted:#aeb9c9;--ink:#172033;--pale:#f4f7fb}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.6}
-    a{text-decoration:none;color:inherit}.wrap{width:min(1120px,92%);margin:auto}
-    header{background:rgba(16,24,39,.97);color:#fff;position:sticky;top:0;z-index:10;border-bottom:1px solid #ffffff18}
-    .nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{font-size:1.18rem;font-weight:800;letter-spacing:.2px}.brand span{color:var(--yellow)}
-    nav{display:flex;gap:22px;align-items:center;font-size:.93rem}nav a:hover{color:var(--yellow)}
-    .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--yellow);color:#172033;padding:12px 19px;border-radius:8px;font-weight:800}
-    .hero{background:linear-gradient(115deg,rgba(12,20,34,.96),rgba(17,35,57,.86)),url('https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=1800&q=85') center/cover;color:#fff;padding:100px 0 92px}
-    .hero-inner{max-width:720px}.eyebrow{color:var(--yellow);font-weight:800;text-transform:uppercase;letter-spacing:2px;font-size:.82rem}
-    h1{font-size:clamp(2.4rem,6vw,4.6rem);line-height:1.08;margin:14px 0 20px;letter-spacing:-1.5px}
-    .hero p{font-size:1.12rem;color:#d5deea;max-width:620px;margin:0 0 28px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap}
-    .btn-outline{border:1px solid #ffffff88;color:#fff;padding:11px 19px;border-radius:8px;font-weight:700}
-    .trust{background:#fff;box-shadow:0 10px 35px #15243a12;position:relative;margin-top:-28px;border-radius:12px;padding:20px;display:grid;grid-template-columns:repeat(3,1fr);gap:15px;text-align:center}
-    .trust strong{display:block;font-size:1.03rem}.trust span{font-size:.88rem;color:#647086}
-    section{padding:78px 0}.section-head{text-align:center;max-width:680px;margin:0 auto 38px}.section-head .eyebrow{color:#c18412}
-    h2{font-size:clamp(1.9rem,4vw,2.7rem);line-height:1.15;margin:9px 0 12px;color:var(--navy)}.section-head p{color:#687489;margin:0}
-    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.service{padding:25px;border:1px solid #e4e9f0;border-radius:13px;background:#fff;transition:.2s}.service:hover{transform:translateY(-4px);box-shadow:0 14px 32px #17243a12}
-    .service .ico{width:48px;height:48px;display:grid;place-items:center;background:#fff4d9;border-radius:12px;font-size:1.55rem}.service h3{margin:15px 0 6px;color:var(--navy)}.service p{margin:0;color:#687489;font-size:.95rem}
-    .about{background:var(--pale)}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}.about-photo{min-height:360px;border-radius:16px;background:linear-gradient(#10182722,#10182722),url('https://images.unsplash.com/photo-1581244277943-fe4a9c777189?auto=format&fit=crop&w=1100&q=85') center/cover}
-    .about-copy p{color:#667286}.checks{padding:0;list-style:none}.checks li{margin:10px 0}.checks li:before{content:"✓";color:#bd8315;font-weight:900;margin-right:10px}
-    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.gallery img{width:100%;height:230px;object-fit:cover;border-radius:12px;display:block;background:#e8edf3}.gallery figure{margin:0}.gallery figcaption{font-weight:700;padding:8px 2px;color:#273349}
-    .cta{background:var(--navy);color:#fff;text-align:center}.cta h2{color:#fff}.cta p{color:#c5cfdd;max-width:620px;margin:0 auto 25px}
-    footer{background:#0b1220;color:#c1cada;padding:35px 0}.footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footer-brand{font-weight:800;color:#fff}.footer-brand span{color:var(--yellow)}footer small{color:#8996aa}
-    .float-wa{position:fixed;right:18px;bottom:18px;z-index:20;background:#20c76a;color:#fff;padding:13px 18px;border-radius:30px;font-weight:800;box-shadow:0 6px 22px #0003}
-    @media(max-width:760px){nav{display:none}.hero{padding:76px 0 78px}.trust{grid-template-columns:1fr}.services{grid-template-columns:1fr 1fr}.about-grid{grid-template-columns:1fr}.about-photo{min-height:260px}.gallery{grid-template-columns:1fr 1fr}}
-    @media(max-width:480px){.services,.gallery{grid-template-columns:1fr}.gallery img{height:220px}.nav-cta{padding:10px 12px;font-size:.85rem}section{padding:60px 0}}
-  </style>
-  <script type="application/ld+json">
-  {
-    "@context":"https://schema.org",
-    "@type":"HomeAndConstructionBusiness",
-    "name":"Urban Fixit Singapore",
-    "url":"https://urbanfixitsg.github.io/urbanfixit-singapore/",
-    "telephone":"+6589092576",
-    "areaServed":{"@type":"Country","name":"Singapore"},
-    "description":"Electrical and handyman services for homes, offices and businesses across Singapore."
-  }
-  </script>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Urban Fixit Singapore | Electrician & Handyman Services</title>
+
+<meta name="description" content="Urban Fixit Singapore offers electrical repair, wiring, lighting, ceiling fan installation, power point repair and handyman services for homes and offices across Singapore.">
+
+<meta name="robots" content="index, follow">
+
+<link rel="canonical" href="https://urbanfixitsg.github.io/urbanfixit-singapore/">
+
+<meta name="theme-color" content="#101827">
+
+<meta property="og:title" content="Urban Fixit Singapore | Electrical & Handyman Services">
+
+<meta property="og:description" content="Reliable electrical repair and handyman services across Singapore.">
+
+<meta property="og:type" content="website">
+
+<meta property="og:url" content="https://urbanfixitsg.github.io/urbanfixit-singapore/">
+
+<style>
+
+:root {
+
+--navy:#101827;
+
+--navy2:#17243a;
+
+--yellow:#ffbd36;
+
+--white:#ffffff;
+
+--gray:#687489;
+
+--light:#f4f7fb;
+
+}
+
+* {box-sizing:border-box;}
+
+html {scroll-behavior:smooth;}
+
+body {
+
+margin:0;
+
+font-family:Arial,Helvetica,sans-serif;
+
+color:#172033;
+
+line-height:1.6;
+
+}
+
+.wrap {
+
+width:min(1120px,92%);
+
+margin:auto;
+
+}
+
+a {text-decoration:none;color:inherit;}
+
+header {
+
+background:var(--navy);
+
+color:white;
+
+position:sticky;
+
+top:0;
+
+z-index:100;
+
+}
+
+.nav {
+
+min-height:75px;
+
+display:flex;
+
+align-items:center;
+
+justify-content:space-between;
+
+gap:15px;
+
+}
+
+.brand {
+
+font-size:22px;
+
+font-weight:900;
+
+letter-spacing:1px;
+
+}
+
+.brand span {color:var(--yellow);}
+
+nav {
+
+display:flex;
+
+gap:22px;
+
+font-size:14px;
+
+}
+
+nav a:hover {color:var(--yellow);}
+
+.nav-cta,.btn {
+
+display:inline-block;
+
+background:var(--yellow);
+
+color:#172033;
+
+padding:12px 20px;
+
+border-radius:8px;
+
+font-weight:bold;
+
+}
+
+.hero {
+
+background:
+
+linear-gradient(110deg,rgba(10,18,32,.96),rgba(16,32,53,.78)),
+
+url('https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=1800&q=85')
+
+center/cover;
+
+color:white;
+
+padding:110px 0;
+
+}
+
+.hero-inner {max-width:750px;}
+
+.eyebrow {
+
+color:#d69b25;
+
+font-size:13px;
+
+font-weight:bold;
+
+letter-spacing:2px;
+
+text-transform:uppercase;
+
+}
+
+.hero .eyebrow {color:var(--yellow);}
+
+h1 {
+
+font-size:clamp(38px,6vw,68px);
+
+line-height:1.1;
+
+margin:15px 0 20px;
+
+}
+
+.hero p {
+
+color:#d5deea;
+
+font-size:18px;
+
+max-width:650px;
+
+}
+
+.hero-actions {
+
+display:flex;
+
+gap:13px;
+
+flex-wrap:wrap;
+
+margin-top:28px;
+
+}
+
+.btn-outline {
+
+display:inline-block;
+
+border:1px solid white;
+
+color:white;
+
+padding:11px 20px;
+
+border-radius:8px;
+
+font-weight:bold;
+
+}
+
+.trust {
+
+display:grid;
+
+grid-template-columns:repeat(3,1fr);
+
+gap:15px;
+
+padding:28px;
+
+margin-top:-25px;
+
+background:white;
+
+border-radius:13px;
+
+box-shadow:0 8px 30px #00000012;
+
+position:relative;
+
+text-align:center;
+
+}
+
+.trust strong {
+
+display:block;
+
+font-size:17px;
+
+}
+
+.trust span {
+
+color:var(--gray);
+
+font-size:13px;
+
+}
+
+section {padding:80px 0;}
+
+.section-head {
+
+text-align:center;
+
+max-width:700px;
+
+margin:0 auto 40px;
+
+}
+
+h2 {
+
+color:var(--navy);
+
+font-size:clamp(29px,4vw,42px);
+
+line-height:1.2;
+
+margin:10px 0;
+
+}
+
+.section-head p {color:var(--gray);}
+
+.services {
+
+display:grid;
+
+grid-template-columns:repeat(3,1fr);
+
+gap:20px;
+
+}
+
+.service {
+
+padding:27px;
+
+border:1px solid #e4e9f0;
+
+border-radius:13px;
+
+background:white;
+
+transition:.25s;
+
+}
+
+.service:hover {
+
+transform:translateY(-5px);
+
+box-shadow:0 12px 30px #17243a15;
+
+}
+
+.ico {
+
+width:52px;
+
+height:52px;
+
+display:grid;
+
+place-items:center;
+
+background:#fff4d9;
+
+border-radius:12px;
+
+font-size:26px;
+
+}
+
+.service h3 {
+
+color:var(--navy);
+
+margin:15px 0 7px;
+
+}
+
+.service p {
+
+color:var(--gray);
+
+font-size:14px;
+
+margin:0;
+
+}
+
+.about {background:var(--light);}
+
+.about-grid {
+
+display:grid;
+
+grid-template-columns:1fr 1fr;
+
+gap:45px;
+
+align-items:center;
+
+}
+
+.about-photo {
+
+min-height:380px;
+
+border-radius:16px;
+
+background:url('https://images.unsplash.com/photo-1581244277943-fe4a9c777189?auto=format&fit=crop&w=1100&q=85') center/cover;
+
+}
+
+.about-copy p {color:var(--gray);}
+
+.checks {
+
+list-style:none;
+
+padding:0;
+
+}
+
+.checks li {margin:12px 0;}
+
+.checks li:before {
+
+content:"✓";
+
+color:#bd8315;
+
+font-weight:bold;
+
+margin-right:10px;
+
+}
+
+.gallery {
+
+display:grid;
+
+grid-template-columns:repeat(3,1fr);
+
+gap:18px;
+
+}
+
+.gallery figure {
+
+margin:0;
+
+overflow:hidden;
+
+border-radius:13px;
+
+background:white;
+
+box-shadow:0 5px 20px #17243a12;
+
+}
+
+.gallery img {
+
+width:100%;
+
+height:240px;
+
+object-fit:cover;
+
+display:block;
+
+transition:transform .3s;
+
+}
+
+.gallery figure:hover img {transform:scale(1.05);}
+
+.gallery figcaption {
+
+font-weight:bold;
+
+padding:13px;
+
+}
+
+.why {
+
+background:var(--light);
+
+}
+
+.why-grid {
+
+display:grid;
+
+grid-template-columns:repeat(3,1fr);
+
+gap:20px;
+
+}
+
+.why-card {
+
+background:white;
+
+padding:25px;
+
+border-radius:12px;
+
+text-align:center;
+
+}
+
+.why-card h3 {color:var(--navy);}
+
+.why-card p {
+
+color:var(--gray);
+
+font-size:14px;
+
+}
+
+.cta {
+
+background:var(--navy);
+
+color:white;
+
+text-align:center;
+
+}
+
+.cta h2 {color:white;}
+
+.cta p {
+
+color:#c5cfdd;
+
+max-width:650px;
+
+margin:15px auto 25px;
+
+}
+
+footer {
+
+background:#0b1220;
+
+color:#c1cada;
+
+padding:35px 0;
+
+}
+
+.footer-row {
+
+display:flex;
+
+justify-content:space-between;
+
+gap:20px;
+
+flex-wrap:wrap;
+
+}
+
+.footer-brand {
+
+font-weight:900;
+
+font-size:20px;
+
+color:white;
+
+}
+
+.footer-brand span {color:var(--yellow);}
+
+footer small {color:#8996aa;}
+
+.float-wa {
+
+position:fixed;
+
+right:18px;
+
+bottom:18px;
+
+z-index:200;
+
+background:#20c76a;
+
+color:white;
+
+padding:14px 20px;
+
+border-radius:30px;
+
+font-weight:bold;
+
+box-shadow:0 6px 22px #0003;
+
+}
+
+@media(max-width:760px) {
+
+nav {display:none;}
+
+.hero {padding:80px 0;}
+
+.trust {grid-template-columns:1fr;}
+
+.services {grid-template-columns:1fr 1fr;}
+
+.about-grid {grid-template-columns:1fr;}
+
+.about-photo {min-height:270px;}
+
+.gallery {grid-template-columns:1fr 1fr;}
+
+.why-grid {grid-template-columns:1fr;}
+
+}
+
+@media(max-width:480px) {
+
+.services,.gallery {grid-template-columns:1fr;}
+
+.gallery img {height:230px;}
+
+.nav-cta {font-size:12px;padding:10px 12px;}
+
+section {padding:60px 0;}
+
+.hero h1 {font-size:39px;}
+
+}
+
+</style>
+
+<script type="application/ld+json">
+
+{
+
+"@context":"https://schema.org",
+
+"@type":"HomeAndConstructionBusiness",
+
+"name":"Urban Fixit Singapore",
+
+"url":"https://urbanfixitsg.github.io/urbanfixit-singapore/",
+
+"telephone":"+6589092576",
+
+"areaServed":{
+
+"@type":"Country",
+
+"name":"Singapore"
+
+},
+
+"description":"Electrical repair, installation and handyman services across Singapore."
+
+}
+
+</script>
+
 </head>
+
 <body>
+
 <header>
-  <div class="wrap nav">
-    <a class="brand" href="#home">URBAN <span>FIXIT</span></a>
-    <nav aria-label="Main navigation">
-      <a href="#services">Services</a><a href="#about">About</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
-    </nav>
-    <a class="nav-cta" href="https://wa.me/6589092576" target="_blank" rel="noopener">WhatsApp Us</a>
-  </div>
+
+<div class="wrap nav">
+
+<a class="brand" href="#home">URBAN <span>FIXIT</span></a>
+
+<nav>
+
+<a href="#home">Home</a>
+
+<a href="#services">Services</a>
+
+<a href="#about">About</a>
+
+<a href="#gallery">Gallery</a>
+
+<a href="#contact">Contact</a>
+
+</nav>
+
+<a class="nav-cta" href="https://wa.me/6589092576" target="_blank" rel="noopener">WhatsApp Us</a>
+
+</div>
+
 </header>
+
 <main>
-  <section class="hero" id="home">
-    <div class="wrap hero-inner">
-      <div class="eyebrow">Serving Singapore</div>
-      <h1>Reliable Electrical &amp; Handyman Services</h1>
-      <p>Practical repair and maintenance solutions for homes, offices and businesses. Get in touch with Urban Fixit Singapore to discuss your job.</p>
-      <div class="hero-actions">
-        <a class="btn" href="https://wa.me/6589092576?text=Hello%20Urban%20Fixit%2C%20I%20need%20a%20quotation." target="_blank" rel="noopener">Get a Free Enquiry</a>
-        <a class="btn-outline" href="#services">Explore Services</a>
-      </div>
-    </div>
-  </section>
-  <div class="wrap trust">
-    <div><strong>Electrical Repairs</strong><span>Home and office troubleshooting</span></div>
-    <div><strong>Handyman Support</strong><span>Everyday repair and maintenance</span></div>
-    <div><strong>Serving Singapore</strong><span>Contact us to discuss your location</span></div>
-  </div>
 
-  <section id="services">
-    <div class="wrap">
-      <div class="section-head"><div class="eyebrow">What We Do</div><h2>Our Services</h2><p>Helpful repair and installation services for your home or workplace.</p></div>
-      <div class="services">
-        <article class="service"><div class="ico">⚡</div><h3>Electrical Repair</h3><p>Electrical troubleshooting, repairs and maintenance for common home and office issues.</p></article>
-        <article class="service"><div class="ico">💡</div><h3>Light Installation</h3><p>Light installation, replacement and repair to brighten your space.</p></article>
-        <article class="service"><div class="ico">🌀</div><h3>Fan Installation</h3><p>Ceiling fan and exhaust fan installation, replacement and repair.</p></article>
-        <article class="service"><div class="ico">🔌</div><h3>Power Points</h3><p>Power point installation, replacement and repair, subject to site assessment.</p></article>
-        <article class="service"><div class="ico">🔧</div><h3>Handyman Services</h3><p>General home repair and small maintenance jobs for homes and offices.</p></article>
-        <article class="service"><div class="ico">🏠</div><h3>Home Maintenance</h3><p>Practical repair solutions to help keep your property in good condition.</p></article>
-      </div>
-    </div>
-  </section>
+<section class="hero" id="home">
 
-  <section class="about" id="about">
-    <div class="wrap about-grid">
-      <div class="about-photo" role="img" aria-label="Technician working on a home repair"></div>
-      <div class="about-copy"><div class="eyebrow">About Urban Fixit</div><h2>Make Repairs Easier</h2>
-        <p>Urban Fixit Singapore provides electrical and handyman services for homes, offices and businesses. We aim to make arranging repairs straightforward, with clear communication about the work required.</p>
-        <ul class="checks"><li>Friendly and practical service</li><li>Discuss the job before arranging a visit</li><li>Serving homes, offices and businesses across Singapore</li></ul>
-        <a class="btn" href="https://wa.me/6589092576" target="_blank" rel="noopener">Contact on WhatsApp</a>
-      </div>
-    </div>
-  </section>
+<div class="wrap hero-inner">
 
-  <section id="gallery">
-    <div class="wrap">
-      <div class="section-head"><div class="eyebrow">Work &amp; Services</div><h2>Gallery</h2><p>A look at electrical, installation and repair work. Replace these sample photos with your own completed-job photos anytime.</p></div>
-      <div class="gallery">
-        <figure><img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=800&q=80" alt="Electrical repair and wiring work" loading="lazy"><figcaption>Electrical Work</figcaption></figure>
-        <figure><img src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=800&q=80" alt="Modern indoor lighting installation" loading="lazy"><figcaption>Lighting Installation</figcaption></figure>
-        <figure><img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=800&q=80" alt="Tools used for home maintenance" loading="lazy"><figcaption>Repair &amp; Maintenance</figcaption></figure>
-      </div>
-    </div>
-  </section>
+<div class="eyebrow">Serving Singapore</div>
 
-  <section class="cta" id="contact">
-    <div class="wrap"><div class="eyebrow">Need Help With a Repair?</div><h2>Let's Discuss Your Job</h2><p>Send us a WhatsApp message with a short description and photos of the work, if available. We will get back to discuss the next step.</p>
-      <a class="btn" href="https://wa.me/6589092576?text=Hello%20Urban%20Fixit%2C%20I%20would%20like%20to%20enquire%20about%20your%20services." target="_blank" rel="noopener">Message Urban Fixit</a>
-    </div>
-  </section>
+<h1>Reliable Electrical & Handyman Services</h1>
+
+<p>
+
+Professional repair and maintenance solutions for homes, offices and businesses.
+
+Contact Urban Fixit Singapore for your electrical and handyman needs.
+
+</p>
+
+<div class="hero-actions">
+
+<a class="btn" href="https://wa.me/6589092576?text=Hello%20Urban%20Fixit%2C%20I%20need%20a%20quotation." target="_blank" rel="noopener">Get a Free Enquiry</a>
+
+<a class="btn-outline" href="#services">Explore Services</a>
+
+</div>
+
+</div>
+
+</section>
+
+<div class="wrap trust">
+
+<div>
+
+<strong>Electrical Repairs</strong>
+
+<span>Repair and troubleshooting</span>
+
+</div>
+
+<div>
+
+<strong>Handyman Services</strong>
+
+<span>Home and office maintenance</span>
+
+</div>
+
+<div>
+
+<strong>Serving Singapore</strong>
+
+<span>Contact us for enquiries</span>
+
+</div>
+
+</div>
+
+<section id="services">
+
+<div class="wrap">
+
+<div class="section-head">
+
+<div class="eyebrow">What We Do</div>
+
+<h2>Our Services</h2>
+
+<p>Practical repair and installation services for your home or workplace.</p>
+
+</div>
+
+<div class="services">
+
+<article class="service">
+
+<div class="ico">⚡</div>
+
+<h3>Electrical Repair</h3>
+
+<p>Electrical troubleshooting, repair and maintenance for common home and office issues.</p>
+
+</article>
+
+<article class="service">
+
+<div class="ico">💡</div>
+
+<h3>Light Installation</h3>
+
+<p>Light installation, replacement and repair to brighten your space.</p>
+
+</article>
+
+<article class="service">
+
+<div class="ico">🌀</div>
+
+<h3>Fan Installation</h3>
+
+<p>Ceiling fan and exhaust fan installation, replacement and repair.</p>
+
+</article>
+
+<article class="service">
+
+<div class="ico">🔌</div>
+
+<h3>Power Points</h3>
+
+<p>Power point installation, replacement and repair, subject to site assessment.</p>
+
+</article>
+
+<article class="service">
+
+<div class="ico">🔧</div>
+
+<h3>Handyman Services</h3>
+
+<p>General home repairs and small maintenance jobs for homes and offices.</p>
+
+</article>
+
+<article class="service">
+
+<div class="ico">🏠</div>
+
+<h3>Home Maintenance</h3>
+
+<p>Practical repair solutions to help maintain your property.</p>
+
+</article>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="about" id="about">
+
+<div class="wrap about-grid">
+
+<div class="about-photo" role="img" aria-label="Technician working on home repairs"></div>
+
+<div class="about-copy">
+
+<div class="eyebrow">About Urban Fixit</div>
+
+<h2>Make Repairs Easier</h2>
+
+<p>
+
+Urban Fixit Singapore provides electrical and handyman services for homes, offices and businesses. We aim to make arranging repairs straightforward with clear communication about the work required.
+
+</p>
+
+<ul class="checks">
+
+<li>Friendly and practical service</li>
+
+<li>Discuss the job before arranging a visit</li>
+
+<li>Serving homes and offices across Singapore</li>
+
+<li>Clear communication about repair requirements</li>
+
+</ul>
+
+<a class="btn" href="https://wa.me/6589092576" target="_blank" rel="noopener">Contact on WhatsApp</a>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="gallery">
+
+<div class="wrap">
+
+<div class="section-head">
+
+<div class="eyebrow">Our Work</div>
+
+<h2>Our Work Gallery</h2>
+
+<p>Explore our electrical installation, repairs and handyman services.</p>
+
+</div>
+
+<div class="gallery">
+
+<figure>
+
+<img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=800&q=80" alt="Electrical repair work" loading="lazy">
+
+<figcaption>Electrical Repair</figcaption>
+
+</figure>
+
+<figure>
+
+<img src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=800&q=80" alt="Lighting installation" loading="lazy">
+
+<figcaption>Lighting Installation</figcaption>
+
+</figure>
+
+<figure>
+
+<img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=800&q=80" alt="Repair tools" loading="lazy">
+
+<figcaption>Repair & Maintenance</figcaption>
+
+</figure>
+
+<figure>
+
+<img src="https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=800&q=80" alt="Handyman tools" loading="lazy">
+
+<figcaption>Handyman Services</figcaption>
+
+</figure>
+
+<figure>
+
+<img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=800&q=80" alt="Technical installation work" loading="lazy">
+
+<figcaption>Installation Work</figcaption>
+
+</figure>
+
+<figure>
+
+<img src="https://images.unsplash.com/photo-1523413651479-597eb2da0ad6?auto=format&fit=crop&w=800&q=80" alt="Home improvement" loading="lazy">
+
+<figcaption>Home Improvement</figcaption>
+
+</figure>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="why">
+
+<div class="wrap">
+
+<div class="section-head">
+
+<div class="eyebrow">Why Choose Us</div>
+
+<h2>Why Urban Fixit?</h2>
+
+<p>Simple and convenient repair enquiries for your home and workplace.</p>
+
+</div>
+
+<div class="why-grid">
+
+<div class="why-card">
+
+<div class="ico">🤝</div>
+
+<h3>Friendly Service</h3>
+
+<p>Clear communication and practical repair support.</p>
+
+</div>
+
+<div class="why-card">
+
+<div class="ico">🛠️</div>
+
+<h3>Practical Solutions</h3>
+
+<p>Electrical and general handyman repair services.</p>
+
+</div>
+
+<div class="why-card">
+
+<div class="ico">📱</div>
+
+<h3>Easy Enquiry</h3>
+
+<p>Send your job details and photos through WhatsApp.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="cta" id="contact">
+
+<div class="wrap">
+
+<div class="eyebrow">Need Help With a Repair?</div>
+
+<h2>Let's Discuss Your Job</h2>
+
+<p>
+
+Send us a WhatsApp message with a short description and photos of your work, if available. We will get back to discuss the next step.
+
+</p>
+
+<a class="btn" href="https://wa.me/6589092576?text=Hello%20Urban%20Fixit%2C%20I%20would%20like%20to%20enquire%20about%20your%20services." target="_blank" rel="noopener">
+
+Message Urban Fixit
+
+</a>
+
+</div>
+
+</section>
+
 </main>
+
 <footer>
-  <div class="wrap footer-row"><div><div class="footer-brand">URBAN <span>FIXIT</span> SINGAPORE</div><small>Electrical &amp; Handyman Services · Serving Singapore</small></div>
-    <div><a href="https://wa.me/6589092576" target="_blank" rel="noopener">WhatsApp: +65 8909 2576</a><br><small>© <span id="year">2026</span> Urban Fixit Singapore</small></div>
-  </div>
+
+<div class="wrap footer-row">
+
+<div>
+
+<div class="footer-brand">URBAN <span>FIXIT</span> SINGAPORE</div>
+
+<small>Electrical & Handyman Services · Serving Singapore</small>
+
+</div>
+
+<div>
+
+<a href="https://wa.me/6589092576" target="_blank" rel="noopener">WhatsApp: +65 8909 2576</a>
+
+<br>
+
+<small>© <span id="year">2027</span> Urban Fixit Singapore</small>
+
+</div>
+
+</div>
+
 </footer>
-<a class="float-wa" href="https://wa.me/6589092576" target="_blank" rel="noopener" aria-label="Chat with Urban Fixit on WhatsApp">WhatsApp</a>
+
+<a class="float-wa" href="https://wa.me/6589092576" target="_blank" rel="noopener" aria-label="Chat with Urban Fixit on WhatsApp">
+
+WhatsApp
+
+</a>
+
 </body>
+
 </html>
